@@ -4,9 +4,19 @@
 läuft bis zum 04.12.2026 unverändert zu Ende, einschließlich Retest am Do 03.12.
 Dieser Plan beginnt am **Mo 07.12.2026**.
 
-> **Fassung 3 (Entwurf), Stand 22.11.2026.** **Bankdrücken (Mo) und Rumänisches
+> **Fassung 4, Stand 03.12.2026.** **Retest eingetragen: 247,3 W über 20 min → FTP
+> 235 W, LTHR 169 bpm.** Alle Wattwerte und Pulszonen sind nachgerechnet, die
+> Prozentsätze unverändert. **Ziele neu gefasst:** 1. Gesundheit, 2. **lange Strecken bei
+> hohem Tempo** — Schnelligkeit und Ausdauer sind ein gemeinsames Ziel, die 250-km-Tour
+> ist der Prüfstein. **Sprint ist kein Ziel mehr**, sondern eine feste Kleindosis zum
+> Erhalt der Schnellkraft (6 × 10 s, ohne Steigerung). **Tempoblöcke auf der langen Fahrt
+> schon ab Block 2** statt ab Block 3, neue Kennzahl **Durchhaltevermögen**. Wellness-Gate:
+> maßgeblich sind die HRV-Werte in intervals.icu, nicht Garmins HRV-Ampel. Begründung in
+> Abschnitt 14.
+>
+> **Fassung 3 (Entwurf), 22.11.2026.** **Bankdrücken (Mo) und Rumänisches
 > Kreuzheben (Do) mit der Langhantel** statt mit Kurzhanteln. Sicherheitsregeln ohne Rack
-> in Abschnitt 8, Begründung in Abschnitt 14.
+> in Abschnitt 7, Begründung in Abschnitt 14.
 >
 > **Fassung 2 (Entwurf), 16.11.2026.** **Beine zweimal pro Woche** in Block 1–2
 > und Block 5: Do schwer (Rumänisches Kreuzheben, Bulgarische Kniebeuge), Di abends nach
@@ -14,12 +24,12 @@ Dieser Plan beginnt am **Mo 07.12.2026**.
 > Block 3–4 einmal pro Woche als Erhaltung. Gesamtmenge etwa gleich, nur verteilt.
 > Begründung in Abschnitt 14.
 >
-> **Fassung 1 (Entwurf), 15.11.2026.** Erarbeitet im Chat am 15.11.2026.
-> **Wattwerte vorläufig** auf FTP 223 W / LTHR 166 bpm (Retest 22.10.2026). Nach dem
-> Retest am 03.12. werden FTP und LTHR eingetragen; alle Vorgaben stehen als Prozentsatz
-> und wandern ohne Hand am Dokument mit. Block 1 (Winterbasis) ist wochengenau
-> ausgearbeitet, die Blöcke 2 bis 6 als Rahmen — sie werden jeweils vor Blockbeginn in
-> einer eigenen Fassung ausgearbeitet (rollende Planung).
+> **Fassung 1 (Entwurf), 15.11.2026.** Erarbeitet im Chat am 15.11.2026. Wattwerte
+> damals vorläufig auf FTP 223 W / LTHR 166 bpm (Retest 22.10.2026), seit Fassung 4 auf
+> FTP 235 W / LTHR 169 bpm. **Bindend sind die Prozentsätze** — die Wattwerte wandern mit
+> jedem Test mit. Block 1 (Winterbasis) ist wochengenau ausgearbeitet, die Blöcke 2 bis 6
+> als Rahmen — sie werden jeweils vor Blockbeginn in einer eigenen Fassung ausgearbeitet
+> (rollende Planung).
 >
 > **Was aus Plan 1 unverändert gilt**, steht gesammelt in Abschnitt 11. Offene Punkte
 > in Abschnitt 13.
@@ -32,9 +42,22 @@ Dieser Plan beginnt am **Mo 07.12.2026**.
 
 1. **Gesundheit und Langlebigkeit** — Kraft, VO2max, Grundlage, Erholung. Im Zweifel
    gewinnt immer dieser Punkt.
-2. **Schneller werden** — VO2max (und damit das Garmin-Fitnessalter), FTP, Sprint.
-3. **Ausdauer für 250 km / 3.000 hm an einem Tag**, überwiegend Asphalt
-   (Komoot-Tour des Sportlers).
+2. **Lange Strecken bei hohem Tempo** — Schnelligkeit und Ausdauer als **ein** Ziel.
+   Leitgrößen sind die **FTP** und das **Durchhaltevermögen**, also wie viel Leistung nach
+   mehreren Stunden noch da ist. Prüfstein ist die **250-km-Tour mit 3.000 hm**,
+   überwiegend Asphalt (Komoot-Tour des Sportlers).
+
+**Rolle der übrigen Größen:**
+
+- **VO2max** ist Werkzeug und Gesundheitsmarker: Sie hebt die Decke, unter der die FTP
+  wachsen kann, und aus ihr berechnet Garmin das Fitnessalter.
+- **Sprint ist kein Ziel.** Er bleibt als feste Kleindosis im Einfahren am Dienstag
+  (Abschnitt 4), weil Schnellkraft mit dem Alter am schnellsten abbaut — das gehört zu
+  Punkt 1, nicht zu Punkt 2.
+
+**Was „hohes Tempo“ konkret heißt** (Ø-Geschwindigkeit, Ø-Leistung auf langen Fahrten
+oder eine Zielzeit für die 250 km), ist noch offen (Abschnitt 13). Bis dahin wird der
+Fortschritt über den **FTP-Trend** und die **Durchhalte-Kennzahl** gemessen (Abschnitt 4).
 
 **Weitere Vorhaben 2027, ohne Leistungsziel:**
 
@@ -96,7 +119,7 @@ dort oft unnötig angefühlt hat:
 - **20–25 % weniger Umfang** als die Belastungswoche davor
 - **eine kurze, knackige Einheit bleibt** (Di: 3 × 3 min VO2max + 4 Sprints)
 - Do Z2 statt Schwelle, Kraft mit 2 statt 3–4 Sätzen bei gleichem Gewicht
-- lange Fahrt rund 25 % kürzer
+- lange Fahrt rund 25 % kürzer, **ohne Tempoblöcke**
 
 ### Ramp Rate als Bremse
 
@@ -130,9 +153,20 @@ Schlaf < 6 h in zwei Nächten hintereinander
 ```
 
 Maßgeblich beim Ruhepuls ist der abgeschlossene Wert des Vortags (Plan 1, Fassung 7).
-**HRV:** Die Venu 3 läuft seit November 2026. Als Auslöser zählt die HRV erst, wenn
-mindestens vier Wochen Werte vorliegen (voraussichtlich ab Woche 2); bis dahin nur
-beobachten.
+
+**HRV (seit Fassung 4 präzisiert):** Maßgeblich ist der **Nachtwert der Venu 3 in
+intervals.icu** gegen seinen eigenen 7-Tage-Schnitt — **nicht Garmins HRV-Status-Ampel**.
+Die Ampel vergleicht mit einer Baseline, die Garmin erst nach rund drei Wochen Daten
+bildet und die bei der Venu 3 (seit November 2026) noch nicht eingeschwungen ist. Beleg:
+Am 03.12. stand die Ampel auf Rot, die Werte in intervals.icu lagen mit 44 ms über dem
+7-Tage-Schnitt von 43 ms — und der Test brachte einen Bestwert. Als Auslöser zählt die
+HRV erst, wenn mindestens vier Wochen Werte vorliegen (voraussichtlich ab Woche 2); bis
+dahin nur beobachten. Was „deutlich“ in Zahlen heißt, wird dann aus der Streuung der
+eigenen Werte festgelegt.
+
+**Puls beim Einrollen ist kein Abbruchkriterium.** Am 03.12. lag er bei 4–5 °C rund
+17 bpm über dem Oktobertest (125 statt 108 bpm bei ähnlicher Leistung), trotzdem kam ein
+Bestwert. Kälte und Anspannung vor einer harten Einheit treiben ihn hoch.
 
 ---
 
@@ -145,12 +179,12 @@ Tage versetzt).
 | Tag | Rad | Kraft |
 |---|---|---|
 | **Mo** | — | **Rumpf + Oberkörper** (Supersätze) |
-| **Di** | Pendeln direkt, Z2 · **abends Qualität 1: VO2max + Sprints** (Cube) | direkt danach **Beine moderat** |
+| **Di** | Pendeln direkt, Z2 · **abends Qualität 1: VO2max**, Sprints im Einfahren (Cube) | direkt danach **Beine moderat** |
 | **Mi** | Pendeln direkt, locker | **Rumpf kurz** (Zirkel, 2 Runden) |
 | **Do** | **Qualität 2: Schwelle** (Cube, per Gleitzeit im Hellen) | abends **Beine schwer** |
 | **Fr** | Ruhe oder optional 30–40 min Z1 | — |
 | **Sa** | **frei** (wird für andere Arbeiten gebraucht) | optional Mobility |
-| **So** | **lange Fahrt**, Z2 (Cube) | — |
+| **So** | **lange Fahrt**, Z2, ab Block 2 mit Tempoblöcken (Cube) | — |
 
 Täglich bzw. alle zwei Tage: Mobility, Gleichgewicht, Knochenreiz (Abschnitt 9).
 
@@ -186,7 +220,7 @@ Täglich bzw. alle zwei Tage: Mobility, Gleichgewicht, Knochenreiz (Abschnitt 9)
 
 - **Di und Mi direkte Strecke**, ca. 13 km, ca. 40 min, Trekkingrad, nur Hinweg.
 - Kein Leistungs- und Kadenzsensor — gesteuert über Sprechtest und Puls, **HF-Z2 bis
-  137 bpm** (aus LTHR 166). In intervals.icu als `commute` und „kein Powermeter" taggen.
+  139 bpm** (aus LTHR 169). In intervals.icu als `commute` und „kein Powermeter" taggen.
 - **Ab Block 2 (etwa März)** fährt der Mittwoch wieder die lange Strecke, 90 min — wenn
   die Ramp Rate es zulässt. Locker fahren, denn der Donnerstag ist Qualitätstag; sonst
   zurück auf die direkte Strecke.
@@ -195,29 +229,32 @@ Täglich bzw. alle zwei Tage: Mobility, Gleichgewicht, Knochenreiz (Abschnitt 9)
 
 ## 4. Rad — Einheiten und Steigerung
 
-### Zonen (vorläufig, aus FTP 223 W und LTHR 166 bpm)
+### Zonen (aus FTP 235 W und LTHR 169 bpm, Retest 03.12.2026)
 
 **Leistung (Coggan):**
 
-| Zone | % FTP | Watt bei 223 W | Verwendung |
+| Zone | % FTP | Watt bei 235 W | Verwendung |
 |---|---|---|---|
-| Z1 | bis 55 % | bis 122 | Pausen, Erholung, optionale Fahrten |
-| **Z2** | 56–75 % | **123–167** | Pendeln, lange Fahrt |
-| Z3 | 76–90 % | 168–200 | Tempoblöcke ab Block 3 |
-| Z4 | 91–105 % | 201–234 | Schwelle |
-| Z5 | 106–120 % | 235–267 | VO2max 5 × 4 min |
-| Z6 | 121–150 % | 268–334 | Kurzintervalle 30/15 |
-| Z7 | über 150 % | ab 335 | Sprints |
+| Z1 | bis 55 % | bis 129 | Pausen, Erholung, optionale Fahrten |
+| **Z2** | 56–75 % | **132–176** | Pendeln, lange Fahrt |
+| Z3 | 76–90 % | 179–211 | Tempoblöcke der langen Fahrt ab Block 2 |
+| Z4 | 91–105 % | 214–247 | Schwelle |
+| Z5 | 106–120 % | 249–282 | VO2max 5 × 4 min |
+| Z6 | 121–150 % | 284–352 | Kurzintervalle 30/15 |
+| Z7 | über 150 % | ab 353 | Sprints |
 
-**Puls (aus LTHR 166):** Z1 bis 112 · **Z2 113–137** · Z3 138–156 · Z4 157–172 ·
-Z5 ab 173 bpm.
+**Puls (aus LTHR 169, Grenzen wie in intervals.icu):** Z1 bis 114 · **Z2 115–139** ·
+Z3 140–159 · Z4 160–176 · Z5 ab 177 bpm.
 
-Nach dem Retest am 03.12. und dem HFmax-Test am 10.12. werden die Werte nachgetragen.
-**Bindend sind die Prozentsätze.**
+**Vorwerte (Fassung 1–3, FTP 223 W / LTHR 166):** Z2 123–167 W, VO2max 250–259 W,
+Schwelle 201–212 W, HF-Z2 113–137 bpm.
+
+Nach dem HFmax-Test am 10.12. wird „Max HR" nachgetragen. **Bindend sind die
+Prozentsätze.**
 
 ### Lange Fahrt (Sonntag)
 
-- **Reines Z2**, Sprechtest oberste Instanz, Decoupling Pw:HR als Kontrolle (≤ 5 %).
+- **Z2**, Sprechtest oberste Instanz, Decoupling Pw:HR als Kontrolle (≤ 5 %).
 - Zielkadenz auf dem Cube in Z2 **80–85 rpm** (Plan 1, Fassung 8).
 - **Steigerung: +10–15 min pro Belastungswoche**, nur wenn die Ramp Rate unter +3 liegt.
 - **Höhenmeter steigen eigenständig mit** — eine Variable zur Zeit, wie in Plan 1:
@@ -225,8 +262,43 @@ Nach dem Retest am 03.12. und dem HFmax-Test am 10.12. werden die Werte nachgetr
 - **Verpflegung:** ab 90 min Fahrzeit. **Start 60 g Kohlenhydrate pro Stunde, alle 3–4
   Wochen +10 g, bis Mai 80–90 g/h** (Darmtraining für die 250-km-Tour). Aufnahme in
   intervals.icu als `carbs_ingested` eintragen.
-- **Ab Block 3:** Tempoblöcke in Z3 im letzten Drittel der Fahrt — Leistung halten,
-  wenn man schon müde ist.
+
+**Tempoblöcke im letzten Drittel — ab Block 2 (seit Fassung 4, bisher ab Block 3):**
+
+Das ist der Kern von Ziel 2: Leistung halten, wenn man schon müde ist.
+
+| | Vorgabe |
+|---|---|
+| **Intensität** | **80–88 % FTP** (188–207 W), wie die Samstagsblöcke aus Plan 1 |
+| **Lage** | im letzten Drittel der Fahrt, nicht in den letzten 15 min |
+| **Pause** | 8 min locker zwischen den Blöcken |
+| **Start Block 2** | 2 × 10 min |
+| **Steigerung** | +5 min je Block pro Belastungswoche, bis 2 × 20 min |
+| **Block 3** | ab 3 × 15 min, bis 3 × 20 min; danach länger statt härter |
+| **Erholungswochen** | keine Blöcke |
+| **Kontrolle** | Blöcke im Band, Kadenz 85–90 rpm; Puls steigt langsam, das ist normal. Atmung merklich vertieft, Sprechen nur noch in kurzen Sätzen |
+
+**Warum nicht schon in Block 1:** In Block 1 steigen Dauer und Höhenmeter gleichzeitig,
+dazu kommen der zweite Qualitätstag und das Krafttraining mit Gewichten. Eine dritte
+Variable auf der langen Fahrt wäre zu viel auf einmal. Block 1 bleibt reines Z2 — er
+legt die Dauer, auf der die Blöcke ab März sitzen.
+
+**Decoupling** wird an Fahrten mit Blöcken nur über den Z2-Anteil vor dem ersten Block
+gerechnet (Methode aus Plan 1, App-Anforderung 30).
+
+**Kennzahl Durchhaltevermögen (neu in Fassung 4):**
+
+```
+Ø-Leistung beim Treten in der letzten Stunde ÷ Ø-Leistung beim Treten der ganzen Fahrt
+```
+
+- **Reine Z2-Fahrten (Block 1):** Ziel **≥ 95 %**. Darunter ist die Fahrt hinten
+  eingebrochen — häufigste Ursache ist zu wenig Verpflegung.
+- **Fahrten mit Tempoblöcken:** Die Blöcke liegen im letzten Drittel und heben den
+  Schnitt der letzten Stunde — hier zählt stattdessen, **ob die Blöcke im Band liegen**,
+  und die Kennzahl wird nur beobachtet.
+- **Bereitschaftsfahrten (180–200 km):** **≥ 90 %** (Bereitschaftskriterium 1).
+- Ohne Rollphasen gerechnet (0 W und unter 2 km/h fallen heraus).
 
 **Perspektive:** Ende Februar ca. 4:40 h, Ende April bis 5:30 h mit bis 1.500 hm, ab Mai
 5–7 h mit 150 → 200 km und über 2.000 hm.
@@ -237,38 +309,39 @@ Nach dem Retest am 03.12. und dem HFmax-Test am 10.12. werden die Werte nachgetr
 
 | Format | Vorgabe | Pause |
 |---|---|---|
-| **5 × 4 min** | **112–116 % FTP** (250–259 W) | 4 min Z1 |
-| **Kurzintervalle 30/15** | 3 Serien × 10–13 Wdh. **30 s hart / 15 s locker**, Richtwert **125–135 % FTP** (279–301 W) | 3 min Z1 zwischen den Serien |
+| **5 × 4 min** | **112–116 % FTP** (263–273 W) | 4 min Z1 |
+| **Kurzintervalle 30/15** | 3 Serien × 10–13 Wdh. **30 s hart / 15 s locker**, Richtwert **125–135 % FTP** (294–317 W) | 3 min Z1 zwischen den Serien |
 
 - **Steigerung 5 × 4 min:** über die **Nachsteuerregel** aus Plan 1 (Abschnitt 2, Regel 7):
-  Puls in den letzten 60 s der letzten zwei Wiederholungen gegen die LTHR — darunter
-  +5 W bzw. +2 Prozentpunkte, deutlich darüber mit Atmung am Limit −5 W.
+  Puls in den letzten 60 s der letzten zwei Wiederholungen gegen die **LTHR 169** —
+  darunter +5 W bzw. +2 Prozentpunkte, deutlich darüber mit Atmung am Limit −5 W.
 - **Ab Woche 7 im Wechsel mit 30/15.** Die 30/15 werden in den ersten zwei Einheiten
   kalibriert: so hart, dass alle Wiederholungen einer Serie gleich stark gelingen.
   Steigerung über die Zahl der Wiederholungen (10 → 13 pro Serie), dann über die Leistung.
 - **Atmung führt, Puls bestätigt** (Plan 1).
 
-### Sprints (im Einfahren am Dienstag)
+### Sprints (im Einfahren am Dienstag) — feste Kleindosis
 
-Nach 10 min Einfahren, vor dem Hauptteil. **Volle Erholung: 3–4 min locker** zwischen
-den Sprints. Rollender Start bei ca. 25 km/h.
+**Seit Fassung 4 kein Trainingsziel, sondern Erhalt der Schnellkraft** — sie baut mit dem
+Alter von allen Fähigkeiten am schnellsten ab. Deshalb **keine Steigerung und keine
+Kennzahl**.
 
-| Wochen | Sprints |
+| Woche | Sprints |
 |---|---|
-| 1–2 | 6 × 10 s, im Sitzen |
-| 4–5 | 8 × 10 s, im Sitzen |
-| 7–8 | 8 × 15 s, im Stehen |
-| 10–11 | 10 × 15 s, im Stehen |
-| Erholungswochen | 4 × 10 s |
-| ab Block 2 | aus niedrigem Tempo (ca. 15 km/h) statt rollend |
+| **Belastungswochen** | **6 × 10 s**, im Sitzen |
+| **Erholungswochen** | **4 × 10 s**, im Sitzen |
 
-Kennzahl: **Spitzenleistung (pMax)** in intervals.icu, Stand 15.11.2026: 666 W.
+- Nach 10 min Einfahren, vor dem Hauptteil.
+- **Rollender Start** bei ca. 25 km/h, **volle Erholung: 3–4 min locker** zwischen den
+  Sprints.
+- Spitzenleistung (pMax) in intervals.icu wird nur beobachtet, nicht gesteuert
+  (Stand 03.12.2026: 660 W).
 
 ### Qualität 2 — Schwelle (Donnerstag)
 
 Einfahren 15 min, Ausrollen 12 min, **Pause zwischen den Blöcken 5 min Z1.**
 
-- **Vorgabe 90–95 % FTP** (201–212 W), Trittfrequenz 85–90 rpm.
+- **Vorgabe 90–95 % FTP** (212–223 W), Trittfrequenz 85–90 rpm.
 - **Steigerung: länger statt härter.** Zeit in der Zone: 36 → 45 → 40 → 50 min
   (3 × 12 → 3 × 15 → 2 × 20 → 2 × 25 min). Höher wird die Vorgabe erst über die nächste
   FTP.
@@ -292,24 +365,32 @@ Einfahren 15 min, Ausrollen 12 min, **Pause zwischen den Blöcken 5 min Z1.**
 - **Gesundheit vorher:** Wer in den letzten Jahren kein Belastungs-EKG hatte, lässt vor
   dem Test eine sportmedizinische Untersuchung machen — mit Leistungsdiagnostik liefert
   sie zusätzlich eine gemessene HFmax und VO2max.
-- **Danach:** Liegt der Wert über 180, wird „Max HR" in intervals.icu und Garmin
-  angepasst. Die Pulszonen hängen weiter an der **LTHR**. Ein echter Maximalwert hilft vor
-  allem bei der Pulskontrolle der VO2max-Intervalle und macht Garmins VO2max-Schätzung
-  genauer, aus der das Fitnessalter berechnet wird.
+- **Stand vor dem Test:** höchster gemessener Wert **180 bpm** (22.10.2026), am 03.12.
+  177 bpm. **Garmin Connect zeigt 192 bpm** — kein Messwert, sondern eine Schätzung oder
+  ein übernommener Ausreißer. Bis zum Test in Garmin **180** eintragen und die
+  automatische Erkennung abschalten.
+- **Danach:** Der gemessene Wert kommt als „Max HR" in intervals.icu **und** Garmin. Die
+  Pulszonen hängen weiter an der **LTHR**. Ein echter Maximalwert hilft vor allem bei der
+  Pulskontrolle der VO2max-Intervalle und macht Garmins VO2max-Schätzung genauer, aus der
+  das Fitnessalter berechnet wird.
 
 ### FTP-Tests
 
 Protokoll, Anlauf, Go/No-Go und Verschiebungsregel **wie in Plan 1, Abschnitt 2a** —
 gleiche Strecke, Cube, 2,5 bar, ohne 5-min-All-out, ohne eigenen Testtempo-Tag (Pacing
-aus dem letzten Test und den Schwelleneinheiten davor).
+aus dem letzten Test und den Schwelleneinheiten davor). Ergebnisse und Bedingungen in
+`SCHWELLENTESTS.md`.
 
-| Termin | Woche | Lage |
-|---|---|---|
-| Do 03.12.2026 | Plan 1, Woche 16 | Abschluss Plan 1 |
-| **Do 04.02.2027** | 9 | Erholungswoche |
-| **Do 08.04.2027** | 18 | Erholungswoche |
-| **Do 10.06.2027** | 27 | Erholungswoche |
-| **Do 02.09.2027** | 39 | Erholungswoche |
+| Termin | Woche | Lage | Ergebnis |
+|---|---|---|---|
+| Do 03.12.2026 | Plan 1, Woche 16 | Abschluss Plan 1 | **247,3 W → FTP 235 W, LTHR 169** |
+| **Do 04.02.2027** | 9 | Erholungswoche | |
+| **Do 08.04.2027** | 18 | Erholungswoche | |
+| **Do 10.06.2027** | 27 | Erholungswoche | |
+| **Do 02.09.2027** | 39 | Erholungswoche | |
+
+**Pacing-Vorgabe 04.02.:** Ausgangswert ist der Schnitt vom 03.12. (247 W), geprüft an
+den Schwelleneinheiten der Wochen 7 und 8 nach dem Muster aus Plan 1, Abschnitt 2a.
 
 **Testwoche (Anlauf im neuen Wochenrhythmus):**
 
@@ -328,7 +409,8 @@ aus dem letzten Test und den Schwelleneinheiten davor).
 ## 5. Block 1 — Winterbasis (Woche 1–12, 07.12.2026 – 28.02.2027)
 
 **Schwerpunkte:** zweiter Qualitätstag einführen, lange Fahrt von 3:15 auf ca. 4:40 h,
-Krafttraining mit Gewichten lernen, Verpflegung 60 → 70 g/h.
+Krafttraining mit Gewichten lernen, Verpflegung 60 → 70 g/h. **Lange Fahrt reines Z2**,
+Durchhalte-Kennzahl ≥ 95 %.
 
 **Übergang aus Plan 1:** Sa 05.12. frei, **So 06.12. Brückenfahrt ca. 2:30 h Z2**,
 locker.
@@ -342,18 +424,21 @@ Alle Werte in Minuten. Di = Pendeln + Abendeinheit (inkl. Ein- und Ausfahren).
 | 1 | 07.–13.12. | B | 40 | 4 × 4 min + 6 Sprints → 65 | 40 | **HFmax-Test** → 50 | 195 | **390** | 429 |
 | 2 | 14.–20.12. | B | 40 | 5 × 4 min + 6 Sprints → 70 | 40 | 3 × 12 min → 73 | 205 | **428** | 471 |
 | **3** | 21.–27.12. | **E** · Weihnachten | 40 | 3 × 3 min + 4 Sprints → 50 | 40 | 60 Z2 | 150 | **340** | 374 |
-| 4 | 28.12.–03.01. | B · Silvester | 40 | 5 × 4 min + 8 Sprints → 70 | 40 | 3 × 12 min → 73 | 220 | **443** | 487 |
-| 5 | 04.–10.01. | B | 40 | 5 × 4 min + 8 Sprints → 70 | 40 | 3 × 15 min → 82 | 235 | **467** | 514 |
+| 4 | 28.12.–03.01. | B · Silvester | 40 | 5 × 4 min + 6 Sprints → 70 | 40 | 3 × 12 min → 73 | 220 | **443** | 487 |
+| 5 | 04.–10.01. | B | 40 | 5 × 4 min + 6 Sprints → 70 | 40 | 3 × 15 min → 82 | 235 | **467** | 514 |
 | **6** | 11.–17.01. | **E** | 40 | 3 × 3 min + 4 Sprints → 50 | 40 | 60 Z2 | 175 | **365** | 402 |
-| 7 | 18.–24.01. | B | 40 | **30/15** 3 × 10 + 8 Sprints → 65 | 40 | 3 × 15 min → 82 | 245 | **472** | 519 |
-| 8 | 25.–31.01. | B | 40 | 5 × 4 min + 8 Sprints → 70 | 40 | 2 × 20 min → 72 | 260 | **482** | 530 |
+| 7 | 18.–24.01. | B | 40 | **30/15** 3 × 10 + 6 Sprints → 65 | 40 | 3 × 15 min → 82 | 245 | **472** | 519 |
+| 8 | 25.–31.01. | B | 40 | 5 × 4 min + 6 Sprints → 70 | 40 | 2 × 20 min → 72 | 260 | **482** | 530 |
 | **9** | 01.–07.02. | **E · FTP-Test Do 04.02.** | 40 | — | 40 + Öffner | **Test** → 55 | 195 | **330** | 363 |
-| 10 | 08.–14.02. | B | 40 | **30/15** 3 × 13 + 10 Sprints → 70 | 40 | 2 × 20 min → 72 | 270 | **492** | 541 |
-| 11 | 15.–21.02. | B | 40 | 5 × 4 min + 10 Sprints → 70 | 40 | 2 × 25 min → 82 | 280 | **512** | 563 |
+| 10 | 08.–14.02. | B | 40 | **30/15** 3 × 13 + 6 Sprints → 70 | 40 | 2 × 20 min → 72 | 270 | **492** | 541 |
+| 11 | 15.–21.02. | B | 40 | 5 × 4 min + 6 Sprints → 70 | 40 | 2 × 25 min → 82 | 280 | **512** | 563 |
 | **12** | 22.–28.02. | **E** | 40 | 3 × 3 min + 4 Sprints → 50 | 40 | 60 Z2 | 210 | **400** | 440 |
 
 B = Belastungswoche, E = Erholungswoche. **Wochenstunden:** 6,5–8,5 h in
 Belastungswochen.
+
+**Sprints seit Fassung 4 fest bei 6 bzw. 4.** Die Minuten der Abendeinheit bleiben
+unverändert — die Sprints liegen im Einfahren, die Zeit wird dort locker gefahren.
 
 **Erholungswochen:** −21 % (W3), −22 % (W6), −32 % (W9, Testwoche), −22 % (W12)
 gegenüber der Woche davor.
@@ -381,11 +466,11 @@ Belastungswochen.
 
 | Block | Wochen | Zeitraum | Std./Woche | Sonntag | Schwerpunkt |
 |---|---|---|---|---|---|
-| **1 Winterbasis** | 1–12 | 07.12.–28.02. | 6,5–8,5 | 3:15 → 4:40 h | siehe Abschnitt 5 |
-| **2 Aufbau** | 13–21 | 01.03.–02.05. | 9–10 | 4:40 → 5:30 h, bis 1.500 hm | Mi lange Pendelstrecke, erste Fahrt über 150 km |
-| **3 Spezifisch** | 22–33 | 03.05.–25.07. | 10–12 | 5–7 h, 150 → 200 km, über 2.000 hm | Tempoblöcke spät in der Fahrt, Verpflegung 80–90 g/h, Zwei-Tage-Blöcke, Rad am Ring |
+| **1 Winterbasis** | 1–12 | 07.12.–28.02. | 6,5–8,5 | 3:15 → 4:40 h, reines Z2 | siehe Abschnitt 5 |
+| **2 Aufbau** | 13–21 | 01.03.–02.05. | 9–10 | 4:40 → 5:30 h, bis 1.500 hm, **Tempoblöcke 2 × 10 → 2 × 20 min** | Tempo im letzten Drittel, Mi lange Pendelstrecke, erste Fahrt über 150 km |
+| **3 Spezifisch** | 22–33 | 03.05.–25.07. | 10–12 | 5–7 h, 150 → 200 km, über 2.000 hm, **Tempoblöcke 3 × 15 → 3 × 20 min** | Durchhaltevermögen, Verpflegung 80–90 g/h, Zwei-Tage-Blöcke, Rad am Ring |
 | **4 Zielfenster** | 34–39 | 26.07.–05.09. | 9–11 | — | 250 km / 3.000 hm, sobald die Kriterien erfüllt sind |
-| **5 Herbst** | 40–47 | 06.09.–31.10. | 7–9 | kürzer | VO2max, Schwelle, Sprint, Kraft schwerer |
+| **5 Herbst** | 40–47 | 06.09.–31.10. | 7–9 | kürzer | VO2max, Schwelle, Kraft schwerer |
 | **6 Übergang** | 48–50 | 01.11.–21.11. | frei | — | 2–3 Wochen ohne Struktur, dann Plan 3 |
 
 ### Termine und lange Wochenenden 2027
@@ -429,8 +514,8 @@ Einheit die Scheiben passend aufteilen bzw. zwischen den Übungen umstecken.
 
 **Warum keine Zirkel mehr für die Beine:** Im Zirkel sind die Pausen kurz und die Technik
 leidet mit der Ermüdung — gut für Kondition, schlecht, wenn die Last steigen soll. Für
-Sprint, Muskel- und Knochenerhalt im Alter sind **einzelne Sätze mit voller Pause** die
-Standardmethode. Der Rumpfzirkel bleibt als kurze Erhaltungseinheit am Mittwoch.
+Schnellkraft, Muskel- und Knochenerhalt im Alter sind **einzelne Sätze mit voller Pause**
+die Standardmethode. Der Rumpfzirkel bleibt als kurze Erhaltungseinheit am Mittwoch.
 
 ### Rückenregeln (gelten für alle Kraftübungen)
 
@@ -669,6 +754,7 @@ Planverstöße; bewertet wird die Wochensumme.
 | **Donnerstag geht nicht** | Schwelle auf **Fr**, Beine schwer am Freitagabend |
 | **Wetter oder Dunkelheit am Donnerstag** | Plan 1, Abschnitt 4.11: tagsüber → im Dunkeln auf bekannter Strecke → verlegen |
 | **Wellness-Gate rot** | Qualitätseinheit wird 60 min Z2 |
+| **Sonntag verkürzt (ab Block 2)** | Die Tempoblöcke bleiben, gekürzt wird der Z2-Anteil davor — die Blöcke sind der Zweck der Fahrt |
 | **Zeitnot** | Opferreihenfolge: optionale Fahrten → Beine moderat (Di) → Rumpf kurz (Mi) → Pendeln → Kraft Mo → Qualität 1 → zuletzt Schwelle oder lange Fahrt. In Block 1 und 3 ist die lange Fahrt wichtiger, in Block 5 die Qualität |
 | **Krankheit** | mindestens so viele lockere Tage wie Krankheitstage, bevor wieder Intensität gefahren wird. Nichts nachholen |
 | **Urlaub ohne Rad** | Kraft, Rumpf und Mobility brauchen wenig Material; Radwoche als Erholungswoche werten |
@@ -680,14 +766,15 @@ Planverstöße; bewertet wird die Wochensumme.
 | Thema | Fundstelle in Plan 1 |
 |---|---|
 | Testprotokoll, Go/No-Go, Verschiebungsregel, Checkliste nach dem Test | Abschnitt 2a |
-| Ausführungsregeln Intervalle inkl. Nachsteuerregel 7 | Abschnitt 2 |
+| Ausführungsregeln Intervalle inkl. Nachsteuerregel 7 (Schwelle jetzt LTHR 169) | Abschnitt 2 |
 | Trittfrequenz (Cube Z2 80–85 rpm, Kadenz-Gang-Konflikt) | Abschnitt 1 |
 | Methodik Driftanalyse | Abschnitt 1 |
+| Analyse nach Abschnitten (Blöcke getrennt vom Z2-Anteil) — jetzt für den Sonntag | Abschnitt 5, App-Anforderung 30 |
 | Ganzjährig draußen, keine Rolle | Abschnitt 4.11, Fassung 6 |
 | Rumpfzirkel-Übungen und Anleitungen | Abschnitt 3 |
 | Beweglichkeit, Koordination, Knochenreiz | Abschnitt 10 |
 | intervals.icu-Zugang und Endpunkte | Abschnitt 6 |
-| Auswertung der Daten | Abschnitt 7 — mit dem Sonntag als Z2-Tag statt dem Samstag |
+| Auswertung der Daten | Abschnitt 7 — mit dem Sonntag als langem Tag statt dem Samstag |
 | Krafteinheiten werden nicht zuverlässig aufgezeichnet — vor einer Bewertung nachfragen | Abschnitt 7 |
 
 ---
@@ -699,19 +786,29 @@ Planverstöße; bewertet wird die Wochensumme.
    HFmax-Test in Woche 1.
 3. **Dienstag mit zwei Einheiten:** Pendeln und Abendeinheit (Sprints + VO2max). Timer
    als Schrittliste, auch für **30/15** (3 Serien × n Wiederholungen, Serienpause).
+   **Sprints fest:** 6 × 10 s in Belastungswochen, 4 × 10 s in Erholungswochen, keine
+   Steigerung (seit Fassung 4).
 4. **Donnerstag:** Schwellenblöcke als Schrittliste mit wachsender Blocklänge;
    HFmax-Test als eigener Ablauf.
-5. **Lange Fahrt am Sonntag** — die Analyse wertet den Sonntag als sauberen Z2-Tag
-   (Decoupling), nicht mehr den Samstag.
-6. **Satz-Timer** für Kraft (Di Beine moderat, Do Beine schwer, Mo Supersätze):
+5. **Lange Fahrt am Sonntag** — die Analyse wertet den Sonntag als langen Tag. In
+   Block 1 reines Z2 (Decoupling über die ganze Fahrt nach Abschnitt 7 von Plan 1).
+   **Ab Block 2 mit Tempoblöcken:** Blöcke erkennen und gegen 80–88 % FTP prüfen,
+   Decoupling nur über den Z2-Anteil vor dem ersten Block — Logik aus Plan 1,
+   App-Anforderung 30, übertragen vom Samstag auf den Sonntag.
+6. **Kennzahl Durchhaltevermögen** an der Karte der langen Fahrt: Ø-Leistung beim Treten
+   der letzten Stunde ÷ Gesamtschnitt beim Treten. Hinweis unter 95 % bei reinen
+   Z2-Fahrten; an Fahrten mit Blöcken nur anzeigen, nicht bewerten (seit Fassung 4).
+7. **Satz-Timer** für Kraft (Di Beine moderat, Do Beine schwer, Mo Supersätze):
    Satzzahl, Wiederholungsziel, Pausenzeit, Supersatz-Paare; Protokoll mit Gewicht und
    Wiederholungen je Satz. Häufigkeit der Beine je Block (Abschnitt 7) — in Block 3–4
    keine Dienstagseinheit.
-7. **Rumpf voll am Montag, kurz am Mittwoch.**
-8. **Stufenleitern** für Liegestütz, Unterarmstütz, Seitstütz und Klimmzug mit
+8. **Rumpf voll am Montag, kurz am Mittwoch.**
+9. **Stufenleitern** für Liegestütz, Unterarmstütz, Seitstütz und Klimmzug mit
    gespeicherter aktueller Stufe.
-9. **Verpflegungsziel** (g/h) an der Karte der langen Fahrt.
-10. Alle Wattvorgaben als **Prozent der FTP**, wie seit Plan 1, Fassung 12.
+10. **Verpflegungsziel** (g/h) an der Karte der langen Fahrt.
+11. Alle Wattvorgaben als **Prozent der FTP**, wie seit Plan 1, Fassung 12. **FTP 235 W
+    und LTHR 169 bpm** in den Zonen der App eintragen; Pulsprüfung der Pendeltage gegen
+    **HF-Z2 ≤ 139 bpm** (seit Fassung 4).
 
 ---
 
@@ -719,7 +816,9 @@ Planverstöße; bewertet wird die Wochensumme.
 
 | Punkt | Wann |
 |---|---|
-| **FTP und LTHR aus dem Retest 03.12.** eintragen | 03./04.12.2026 |
+| ~~FTP und LTHR aus dem Retest 03.12. eintragen~~ | **erledigt:** 235 W / 169 bpm in intervals.icu; in Garmin/Edge und App nachziehen |
+| **Was heißt „hohes Tempo“ konkret?** Ø-Geschwindigkeit, Ø-Leistung auf langen Fahrten oder Zielzeit für die 250 km — legt die Messgröße von Ziel 2 fest | vor Block 2 |
+| **Max HR in Garmin auf 180** setzen, automatische Erkennung aus (Garmin zeigt 192, kein Messwert) | sofort |
 | **HFmax** aus dem Test 10.12. eintragen | 10.12.2026 |
 | **Art der Rückenprobleme** (Bandscheibe, Verspannungen, anderes?), ärztlich/physiotherapeutisch abgeklärt? Bei Bandscheibenvorfall Kreuzheben vorher mit Physiotherapie absprechen | vor Woche 1 |
 | **Belastungs-EKG / sportmedizinische Untersuchung** vor dem HFmax-Test | vor 10.12.2026 |
@@ -729,12 +828,37 @@ Planverstöße; bewertet wird die Wochensumme.
 | **Klimmzugstange** besorgen | Woche 1 |
 | **Zwei stabile Erhöhungen** auf Schienbeinhöhe als Ablage für die Langhantel (Kreuzheben) | Woche 1 |
 | **Ernährungsplan** auf Plan 2 abstimmen (Defizit bis Block 2, Erhaltung ab Block 3) | vor Woche 1 |
-| **Block 2** wochengenau ausarbeiten | Februar 2027 |
+| **Block 2** wochengenau ausarbeiten, inkl. Tempoblöcke der langen Fahrt | Februar 2027 |
 | Bodensee-Umrundung: ob und wann | bis Block 3 |
 
 ---
 
 ## 14. Änderungen
+
+### Fassung 4 (03.12.2026) gegenüber Fassung 3
+
+**Anlass:** Retest am 03.12.2026 und die Klarstellung des Sportlers zu seinen Zielen:
+Hauptziel sind **lange Strecken bei hohem Tempo**, außerdem Gesundheit — nicht der
+Sprint.
+
+**Retest:** 247,3 W über 20 min (NP 249 W), 5-min-Abschnitte 243 / 252 / 242 / 252 W,
+Ø HF 169, letzte 5 min 174, Decoupling 4,8 % wie am 22.10. Gleiche Beanspruchung bei
+12 W mehr — echter Formgewinn. Einzelheiten in `SCHWELLENTESTS.md`.
+
+| # | Änderung | Begründung |
+|---|---|---|
+| 1 | **FTP 235 W, LTHR 169 bpm**; alle Watt- und Pulswerte nachgerechnet (Z2 132–176 W, VO2max 263–273 W, 30/15 294–317 W, Schwelle 212–223 W, HF-Z2 115–139 bpm, Pendeln ≤ 139 bpm) | Testwerte; Prozentsätze unverändert |
+| 2 | **Zielrangfolge neu:** 1. Gesundheit, 2. lange Strecken bei hohem Tempo. Die bisherigen Ziele 2 (schneller werden) und 3 (250 km) sind zusammengelegt | Klarstellung des Sportlers. Tempo und Ausdauer sind für ihn kein Gegensatz, sondern ein Ziel |
+| 3 | **Sprint kein Ziel mehr**, feste Kleindosis 6 × 10 s (Erholungswochen 4 × 10 s), ohne Steigerung und ohne Kennzahl (Variante B, vom Sportler gewählt) | Sprint trägt zu „lange Strecken bei hohem Tempo“ nichts bei. Kleindosis bleibt für den Schnellkrafterhalt im Alter — kostet 3 min |
+| 4 | **Tempoblöcke auf der langen Fahrt ab Block 2** statt ab Block 3: 80–88 % FTP im letzten Drittel, 2 × 10 → 2 × 20 min, in Block 3 3 × 15 → 3 × 20 min | Durchhaltevermögen bei Tempo ist der Kern von Ziel 2 und braucht mehr Vorlauf als drei Monate. Nicht in Block 1: dort steigen schon Dauer, Höhenmeter, zweiter Qualitätstag und Krafttraining |
+| 5 | **Kennzahl Durchhaltevermögen** (Leistung letzte Stunde ÷ Gesamtschnitt, ≥ 95 % in Block 1) | Messgröße für Ziel 2, bis „hohes Tempo“ konkret definiert ist |
+| 6 | **Wellness-Gate:** HRV-Werte in intervals.icu statt Garmins HRV-Ampel; Einrollpuls kein Abbruchkriterium | 03.12.: Ampel rot, Einrollpuls +17 bpm gegenüber Oktober — trotzdem Bestwert |
+| 7 | **HFmax:** Garmin zeigt 192 bpm ohne Messgrundlage → bis zum Test 180 eintragen | Ein überschätzter Maximalpuls verfälscht Garmins Zonen und Trainingseffekt |
+| 8 | Block 5 ohne Sprint-Schwerpunkt; Abweichungsregel „Sonntag verkürzt“; App-Anforderungen 3, 5, 6, 11; offene Punkte | Folge aus 1–7 |
+
+**Bewusst nicht geändert:** Wochenstruktur, beide Qualitätstage, Schwelle „länger statt
+härter“, Wochenminuten, Testtermine, HFmax-Test am 10.12., Verpflegungssteigerung,
+Krafttraining.
 
 ### Fassung 3 (22.11.2026) gegenüber Fassung 2
 
@@ -764,7 +888,7 @@ sind.
 | 2 | **Zweite Einheit Di abends nach den VO2max-Intervallen**, moderat | Harte Tage hart. Montag (vor den Intervallen), Freitag (direkt nach dem Donnerstag) und Samstag (vor der langen Fahrt) scheiden aus |
 | 3 | **Aufteilen statt mehr:** Do Rumänisches Kreuzheben + Bulgarische Kniebeuge, Di Einbeiniges Hüftheben + Wadenheben + Kelchkniebeuge | Jede Muskelgruppe zweimal pro Woche bei etwa gleicher Gesamtmenge; der Donnerstagabend wird kürzer (ca. 25–30 statt 45 min) |
 | 4 | **Block 3–4: 1 × pro Woche als Erhaltung** | Muster aus Rønnestad 2010; im Sommer tragen die langen Fahrten die Last |
-| 5 | Erholungswochen: Di-Beine entfallen; Abweichungsregeln, Opferreihenfolge und App-Anforderung 6 angepasst | Konsistenz |
+| 5 | Erholungswochen: Di-Beine entfallen; Abweichungsregeln, Opferreihenfolge und App-Anforderung 7 angepasst | Konsistenz |
 
 **Bewusst nicht geändert:** Rumpf bleibt bei zwei Einheiten pro Woche (Mo voll, Mi
 kurz) — er wird zusätzlich bei Koffertragen, Kreuzheben und Bulgarischer Kniebeuge
