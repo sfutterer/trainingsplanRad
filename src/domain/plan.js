@@ -264,6 +264,9 @@ function createFolgeplan(json1, f){
     bloecke: f.bloecke,
     weeks,
     fortschreibung: f.fortschreibung,
+    /* Kennzahl Durchhaltevermoegen der langen Fahrt (Fassung 4) - Plan 1
+       kennt sie nicht, dort bleibt sie null. */
+    durchhalten: f.durchhalten || null,
     sondertage,
     kraft: kraft && {
       ...kraft,

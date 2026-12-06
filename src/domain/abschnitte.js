@@ -32,8 +32,9 @@ import { saturdayBlockData } from './week.js';
    kommen aus plan.json, sobald sie dort stehen. */
 export const ABSCHNITT = {
   stillKmh: 2,          // darunter und bei 0 W: Stillstand
-  rundeMinSek: 10 * 60, // eine Runde ist ein Block, wenn sie 10-14 min dauert
-  rundeMaxSek: 14 * 60,
+  rundeToleranzSek: 2 * 60, // eine Runde ist ein Block, wenn sie hoechstens
+                            // 2 min von der geplanten Blocklaenge abweicht
+                            // (Samstag in Plan 1: 12 min -> 10-14 min)
   rundeMinWatt: 160,    // ... und im Schnitt mindestens so viel Leistung hat
   ueberZ2Anteil: 0.10,  // mehr Zeit ueber Z2 im Z2-Anteil ist "zu hart"
   entkopplungMinSek: 20 * 60  // darunter keine Haelften, die etwas sagen
@@ -64,12 +65,12 @@ export function sekunden(proben){
 /* Aus einer Runde von intervals.icu einen Bereich auf der Bewegungszeit.
    start_time und end_time stehen in Sekunden der Aufzeichnung, also auf
    derselben Achse wie der time-Stream. */
-function rundenBloecke(proben, runden){
+function rundenBloecke(proben, runden, blockSek){
   const out = [];
   for(const r of runden || []){
     if(!r || !Number.isFinite(r.start_time) || !Number.isFinite(r.end_time)) continue;
     const dauer = r.moving_time || r.elapsed_time || (r.end_time - r.start_time);
-    if(dauer < ABSCHNITT.rundeMinSek || dauer > ABSCHNITT.rundeMaxSek) continue;
+    if(Math.abs(dauer - blockSek) > ABSCHNITT.rundeToleranzSek) continue;
     if(!(r.average_watts >= ABSCHNITT.rundeMinWatt)) continue;
     const drin = proben.filter(p => p.zeit >= r.start_time && p.zeit < r.end_time);
     if(!drin.length) continue;
@@ -139,6 +140,24 @@ export function entkopplung(proben){
   return { prozent: (a.ef - b.ef) / a.ef * 100, erste: a, zweite: b, sek: gesamt };
 }
 
+/* Kennzahl Durchhaltevermoegen (Trainingsplan 2, Fassung 4):
+
+     Ø-Leistung beim Treten im letzten Fenster ÷ Ø-Leistung beim Treten der
+     ganzen Fahrt
+
+   Stillstand ist schon heraus (fahrtProben), Rollen ohne Tritt (0 W) faellt
+   hier heraus. Das Fenster - im Plan die letzte Stunde - zaehlt auf der
+   Bewegungszeit. Auf einer Fahrt unter dem doppelten Fenster waere es die
+   halbe Fahrt und sagte nichts ueber "hinten heraus"; dann null. */
+export function durchhalten(proben, bewegt, fensterSek){
+  if(!(fensterSek > 0) || bewegt < 2 * fensterSek) return null;
+  const getreten = proben.filter(p => p.watt > 0);
+  const gesamt = mittel(getreten, 'watt');
+  const letzte = mittel(getreten.filter(p => p.t >= bewegt - fensterSek), 'watt');
+  if(!(gesamt > 0) || !(letzte > 0)) return null;
+  return { prozent: letzte / gesamt * 100, letzte, gesamt, fensterSek };
+}
+
 /* Die Messwerte einer Fahrt auf der Bewegungszeit, geglaettet.
 
    Ausgezogen, weil der Donnerstag dieselbe Vorarbeit braucht wie der Samstag:
@@ -194,6 +213,7 @@ export function fahrtProben(o){
                    sind
      einfahrenSek, ausrollenSek
      z2Max         Obergrenze Z2 in Watt, gegen die der Z2-Anteil zaehlt
+     durchhaltenSek  Fenster der Kennzahl Durchhaltevermoegen, oder null
 
    null, wenn es keinen Leistungsstrom gibt. */
 export function fahrtAbschnitte(o){
@@ -209,7 +229,7 @@ export function fahrtAbschnitte(o){
   let blockQuelle = null;
   const soll = o.bloecke;
   if(soll && soll.reps > 0){
-    bloecke = rundenBloecke(proben, o.runden);
+    bloecke = rundenBloecke(proben, o.runden, soll.minutes * 60);
     if(bloecke.length) blockQuelle = 'runden';
     else {
       const fenster = soll.minutes * 60;
@@ -264,6 +284,7 @@ export function fahrtAbschnitte(o){
     },
     entkopplung: puls ? entkopplung(driftProben) : null,
     driftSek: sekunden(driftProben),
+    durchhalten: o.durchhaltenSek ? durchhalten(proben, bewegt, o.durchhaltenSek) : null,
     bloecke: bloecke.map(b => abschnitt(b.von, b.bis, { quelle: b.quelle })),
     blockQuelle,
     pausen: pausen.map(p => abschnitt(p.von, p.bis))
@@ -288,8 +309,14 @@ export function abschnittsRahmen(plan, th, week, istSamstag){
   const sr = plan.saturdayRide || {};
   const z2Kad = rpmSpanne(plan.cadence && plan.cadence.byZone && plan.cadence.byZone.z2);
   const blockKad = rpmSpanne(sr.blockCadence);
+  /* Die Kennzahl Durchhaltevermoegen gehoert an die lange Fahrt, und nur
+     ein Plan, der sie nennt, hat sie (Plan 2 ab Fassung 4). */
+  const dh = istSamstag && plan.durchhalten && plan.durchhalten.fensterMinuten > 0
+    ? plan.durchhalten : null;
   return {
     z2Band,
+    durchhaltenSek: dh ? dh.fensterMinuten * 60 : null,
+    durchhaltenZiel: dh ? dh.zielProzent : null,
     blockBand: b ? blockWattBand(plan, th, b) : null,
     bloeckeSoll: b ? { reps: b.reps, minutes: b.minutes, restMinutes: b.restMinutes } : null,
     einfahrenSek: (sr.warmupMinutes || 0) * 60,
@@ -313,11 +340,11 @@ export function abschnittsAuswertung(rahmen, streams, runden){
     tempoMs: streams.tempoMs, kadenz: streams.kadenz, runden,
     bloecke: rahmen.bloeckeSoll,
     einfahrenSek: rahmen.einfahrenSek, ausrollenSek: rahmen.ausrollenSek,
-    z2Max: rahmen.z2Band.max
+    z2Max: rahmen.z2Band.max, durchhaltenSek: rahmen.durchhaltenSek
   });
   if(!a || a.z2.sek < 5 * 60 || !(a.z2.watt >= 0)) return null;
   return Object.assign(a, {
     z2Band: rahmen.z2Band, blockBand: rahmen.blockBand, bloeckeSoll: rahmen.bloeckeSoll,
-    kadenzZiel: rahmen.kadenzZiel
+    kadenzZiel: rahmen.kadenzZiel, durchhaltenZiel: rahmen.durchhaltenZiel
   });
 }

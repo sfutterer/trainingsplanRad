@@ -232,6 +232,23 @@ export const T = {
   blockZuHart: (nr, watt, max) =>
     'Block ' + nr + ' über dem Ziel: Ø ' + Math.round(watt) + ' W, Ziel bis ' + max + ' W.',
 
+  /* Kennzahl Durchhaltevermoegen (Trainingsplan 2, Fassung 4). */
+  durchhalten: (dh, fenster, ziel) =>
+    'Durchhaltevermögen ' + Math.round(dh.prozent) + ' %: Ø ' + Math.round(dh.letzte)
+    + ' W beim Treten in den letzten ' + fenster + ' min, ' + Math.round(dh.gesamt)
+    + ' W über die ganze Fahrt (Ziel mindestens ' + ziel + ' %).',
+
+  durchhaltenNiedrig: (dh, fenster, ziel) =>
+    'Durchhaltevermögen ' + Math.round(dh.prozent) + ' %, unter ' + ziel + ' %: Ø '
+    + Math.round(dh.letzte) + ' W beim Treten in den letzten ' + fenster + ' min, '
+    + Math.round(dh.gesamt) + ' W über die ganze Fahrt. Die Fahrt ist hinten eingebrochen – '
+    + 'häufigste Ursache ist zu wenig Verpflegung.',
+
+  durchhaltenMitBloecken: (dh, fenster) =>
+    'Durchhaltevermögen ' + Math.round(dh.prozent) + ' % (Ø ' + Math.round(dh.letzte)
+    + ' W in den letzten ' + fenster + ' min, ' + Math.round(dh.gesamt)
+    + ' W gesamt) – nur beobachtet: die Tempoblöcke heben den Schnitt hinten.',
+
   bloeckeFehlen: (reps, min) =>
     'Geplant ' + reps + ' × ' + min + ' min Block, in der Aufzeichnung nicht gefunden.',
 

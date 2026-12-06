@@ -574,6 +574,19 @@ function abschnittNotes(row, a){
     });
   }
 
+  /* Durchhaltevermoegen (Trainingsplan 2, Fassung 4): an reinen Z2-Fahrten
+     ein Hinweis unter dem Ziel - nie eine Herabstufung. An Fahrten mit
+     Tempobloecken heben die Bloecke im letzten Drittel den Schnitt der
+     letzten Stunde; dort steht die Zahl nur da, gewertet werden die Bloecke. */
+  const dh = a.durchhalten;
+  if(dh && a.durchhaltenZiel){
+    const fenster = minuten(dh.fensterSek);
+    if(soll) notes.push({ kind: 'info', text: T.durchhaltenMitBloecken(dh, fenster) });
+    else notes.push(dh.prozent < a.durchhaltenZiel
+      ? { kind: '', text: T.durchhaltenNiedrig(dh, fenster, a.durchhaltenZiel) }
+      : { kind: 'good', text: T.durchhalten(dh, fenster, a.durchhaltenZiel) });
+  }
+
   const kz = a.kadenzZiel;
   if(kz && kz.z2 && a.z2.kadenz > 0){
     notes.push(a.z2.kadenz < kz.z2Min

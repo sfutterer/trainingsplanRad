@@ -162,10 +162,21 @@ export function tagDaten(plan, week, tag){
        Block nennt dafuer unter kraftErsatz, welches Programm wodurch ersetzt
        wird; null heisst: entfaellt. Eine ausgearbeitete Woche sagt selbst,
        was sie will, und bleibt unberuehrt. */
-    const ersatz = week > plan.weekCount ? blockFuerWoche(plan, week).kraftErsatz : null;
-    if(!ersatz) return tage;
+    if(week <= plan.weekCount) return tage;
+    const block = blockFuerWoche(plan, week);
+    const ersatz = block.kraftErsatz || null;
+    /* Ebenso die lange Fahrt: ab Block 2 traegt sie Tempobloecke im letzten
+       Drittel (Fassung 4), die Vorlage aus Block 1 ist aber reines Z2. Der
+       Block nennt unter langErsatz Hinweis und Bloecke seiner Startdosis -
+       nur in Belastungswochen; Erholungs- und Testwochen bleiben ohne. */
+    const lang = block.langErsatz && !isRecoveryWeek(plan, week) &&
+                 plan.testWeekList.indexOf(week) < 0 ? block.langErsatz : null;
+    if(!ersatz && !lang) return tage;
     return tage.flatMap(u => {
-      if(u.kind !== 'kraft' || !(u.programm in ersatz)) return [u];
+      if(lang && u.kind === 'lang'){
+        return [{ ...u, note: lang.note || u.note, bloecke: lang.bloecke || u.bloecke }];
+      }
+      if(!ersatz || u.kind !== 'kraft' || !(u.programm in ersatz)) return [u];
       const neu = ersatz[u.programm];
       return neu ? [{ ...u, programm: neu, title: null }] : [];
     });

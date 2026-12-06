@@ -419,3 +419,57 @@ describe('Trainingswoche fuer Rumpf und Kraft', () => {
     expect(t.zirkel.map(z => z.datum.getDay())).toEqual([1]);
   });
 });
+
+/* Trainingsplan 2, Fassung 4 (03.12.2026): Sprint ist kein Ziel mehr, die
+   lange Fahrt traegt ab Block 2 Tempobloecke, neue Kennzahl
+   Durchhaltevermoegen. */
+describe('Fassung 4', () => {
+  const sprints = w => {
+    const di = p2.weeks[w - 1].tage.di.find(u => u.kind === 'steps');
+    return di ? di.steps.filter(s => s.type === 'work' && s.sprint) : null;
+  };
+
+  it('haelt die Sprints fest: 6 x 10 s, in Erholungswochen 4 x 10 s, im Sitzen', () => {
+    for(let w = 1; w <= p2.weekCount; w++){
+      const s = sprints(w);
+      if(!s) continue;                                   // Testwoche ohne Abendeinheit
+      expect(s.length).toBe(W.isRecoveryWeek(p2, w) ? 4 : 6);
+      expect(s.every(x => x.seconds === 10 && /im Sitzen/.test(x.effort))).toBe(true);
+    }
+    expect(info('2027-02-16').kennzahlen.find(k => k.label === 'Sprints').wert).toBe('6× 10 s');
+  });
+
+  it('laesst die lange Fahrt in Block 1 reines Z2', () => {
+    for(let w = 1; w <= 12; w++) expect(W.saturdayBlockData(p2, w)).toBeNull();
+    expect(info('2027-02-21').einheiten[0].bloecke.length).toBe(2);  // Fahrt + Verpflegung
+  });
+
+  it('gibt der langen Fahrt ab Block 2 Tempobloecke im letzten Drittel', () => {
+    expect(W.saturdayBlockData(p2, 13)).toMatchObject({ reps: 2, minutes: 10, restMinutes: 8 });
+    expect(W.saturdayBlockData(p2, 22)).toMatchObject({ reps: 3, minutes: 15, restMinutes: 8 });
+    const so = info('2027-03-07');                       // Woche 13, Block 2
+    expect(so.type).toBe('long');
+    expect(so.target.hardMinutes).toBe(20);
+    const tempo = so.einheiten[0].bloecke.find(b => /Tempo/.test(b.label));
+    expect(tempo.label).toBe('2× 10 min Tempo');
+    expect(tempo.wert).toContain('178–196 W');           // 80–88 % von 223 W
+  });
+
+  it('laesst Erholungs- und Testwochen sowie Block 4 ohne Bloecke', () => {
+    expect(W.saturdayBlockData(p2, 15)).toBeNull();      // Erholungswoche Block 2
+    expect(W.saturdayBlockData(p2, 18)).toBeNull();      // Testwoche
+    expect(W.saturdayBlockData(p2, 34)).toBeNull();      // Zielfenster
+    expect(W.saturdayBlockData(p2, 40)).toBeNull();      // Herbst
+  });
+
+  it('meldet langErsatz mit kaputten Bloecken', () => {
+    const k = structuredClone(json);
+    k.folgeplan.bloecke[1].langErsatz.bloecke.reps = 0;
+    expect(planValidate(k).join(' ')).toContain('bloecke[1].langErsatz.bloecke.reps');
+  });
+
+  it('kennt die Kennzahl Durchhaltevermoegen nur in Plan 2', () => {
+    expect(p2.durchhalten).toMatchObject({ fensterMinuten: 60, zielProzent: 95 });
+    expect(plan.durchhalten).toBeUndefined();
+  });
+});

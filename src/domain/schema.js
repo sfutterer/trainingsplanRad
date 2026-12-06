@@ -877,6 +877,7 @@ function pvEinheit2(err, u, f, zonen, kraft){
       pvStr(err, u.verpflegung.gProStunde, f + '.verpflegung.gProStunde');
       pvNum(err, u.verpflegung.abMinuten, f + '.verpflegung.abMinuten', {min:0});
     }
+    pvBlocks(err, u.bloecke, f + '.bloecke');
   } else if(u.kind === 'optional'){
     pvNum(err, u.minMinutes, f + '.minMinutes', {min:0});
     pvNum(err, u.maxMinutes, f + '.maxMinutes', {min:0});
@@ -1006,10 +1007,22 @@ function pvFolgeplan(err, p, f){
           });
         }
       }
+      /* Hinweis und Tempobloecke der langen Fahrt fuer die fortgeschriebenen
+         Belastungswochen des Blocks - siehe tagDaten in week.js. */
+      if(b.langErsatz != null && pvObj(err, b.langErsatz, g + '.langErsatz')){
+        if(b.langErsatz.note != null) pvStr(err, b.langErsatz.note, g + '.langErsatz.note');
+        pvBlocks(err, b.langErsatz.bloecke, g + '.langErsatz.bloecke');
+      }
     });
   }
 
   if(f.kraft != null) pvKraft(err, f.kraft, F + '.kraft');
+
+  /* Kennzahl Durchhaltevermoegen an der langen Fahrt (Fassung 4). */
+  if(f.durchhalten != null && pvObj(err, f.durchhalten, F + '.durchhalten')){
+    pvNum(err, f.durchhalten.fensterMinuten, F + '.durchhalten.fensterMinuten', {min:1});
+    pvNum(err, f.durchhalten.zielProzent, F + '.durchhalten.zielProzent', {min:1});
+  }
 
   /* Was Plan 2 selbst nennt, wird wie in Plan 1 geprueft - die
      Uebungsabschnitte jedenfalls, weil dort das Video haengt. */

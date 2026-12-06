@@ -123,6 +123,24 @@ erscheinen nur in den Einheiten, in denen eine Stange vorkommt – am Dienstag
 mit Kurzhanteln wären sie Lärm. Das Aufwärmen zählt dabei mit: der Satz mit der
 leeren Stange ist der erste Griff an die Hantel.
 
+Seit Fassung 4 (03.12.2026) ist **Sprint kein Ziel mehr**, Ziel 2 heißt jetzt
+„lange Strecken bei hohem Tempo“. Für die App heißt das:
+
+- **Sprints fest** im Einfahren am Dienstag: 6 × 10 s im Sitzen, in
+  Erholungswochen 4 × 10 s – keine Steigerung mehr bis 10 × 15 s.
+- **Tempoblöcke auf der langen Fahrt ab Block 2** (80–88 % FTP im letzten
+  Drittel, 8 min Pause). Eine ausgearbeitete Woche nennt sie unter
+  `so[].bloecke`; für noch nicht ausgearbeitete Belastungswochen steht die
+  Startdosis des Blocks am Block unter `langErsatz` (Block 2: 2 × 10 min,
+  Block 3: 3 × 15 min). Die Auswertung prüft die Blöcke gegen ihr Band und
+  rechnet das Decoupling nur über den Z2-Anteil davor – dieselbe Logik wie der
+  Samstag in Plan 1. Runden zählen als Block, wenn sie höchstens 2 min von der
+  geplanten Blocklänge abweichen (bisher fest 10–14 min).
+- **Kennzahl Durchhaltevermögen** an der langen Fahrt: Ø-Leistung beim Treten
+  in der letzten Stunde ÷ Ø-Leistung beim Treten der ganzen Fahrt, ohne
+  Rollphasen (`folgeplan.durchhalten`). Bei reinen Z2-Fahrten ein Hinweis unter
+  95 %, an Fahrten mit Tempoblöcken nur angezeigt. Ab zwei Stunden Fahrzeit.
+
 **Wochenleiste im Trainingsbereich:** Rumpf und Kraft lassen sich für jede
 Woche ansehen und trainieren, nicht nur für die von heute – über die Plangrenze
 hinweg, mit den Zirkeln und Krafteinheiten genau dieser Woche

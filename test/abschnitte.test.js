@@ -265,7 +265,7 @@ describe('Zerlegung der Fahrt vom 19.09.', () => {
 
   it('die ganze Fahrt als eine Runde ist kein Block', () => {
     /* 4167 s mit 130 W: zu lang und zu schwach. */
-    expect(a.bloecke.every(b => b.sek < ABSCHNITT.rundeMaxSek + 1)).toBe(true);
+    expect(a.bloecke.every(b => b.sek < 12 * 60 + ABSCHNITT.rundeToleranzSek + 1)).toBe(true);
   });
 
   it('nimmt Stillstand heraus, Einfahren und Ausrollen aus der Bewertung', () => {
@@ -414,5 +414,97 @@ describe('Decoupling', () => {
   it('unter 20 min kein Wert', () => {
     const p = Array.from({ length: 600 }, () => ({ dt: 1, watt: 140, hf: 130 }));
     expect(entkopplung(p)).toBeNull();
+  });
+});
+
+/* Kennzahl Durchhaltevermoegen (Trainingsplan 2, Fassung 4): Ø-Leistung
+   beim Treten in der letzten Stunde ÷ Ø-Leistung beim Treten der ganzen
+   Fahrt. Ziel bei reinen Z2-Fahrten mindestens 95 %, an Fahrten mit
+   Tempobloecken nur beobachtet. */
+describe('Durchhaltevermoegen', () => {
+  const p2 = plan.folge;
+  const TH4 = { ftp: 235, lthr: 169, hrmax: 180 };
+  const SO_W1 = dayFromIso('2026-12-13');
+
+  /* Eine lange Fahrt im Sekundentakt: vorne vorneWatt, in der letzten
+     Stunde hintenWatt; alle 10 min 30 s Rollen ohne Tritt. */
+  function lang({ dauer = 4 * 3600, vorne = 150, hinten = 150 } = {}){
+    const zeit = [], watt = [], puls = [], tempo = [], kadenz = [];
+    for(let s = 0; s < dauer; s++){
+      let w = s >= dauer - 3600 ? hinten : vorne;
+      if(s % 600 < 30) w = 0;
+      /* Puls folgt der Leistung - kein Decoupling, damit nur die Kennzahl spricht. */
+      zeit.push(s); watt.push(w); puls.push(w ? w * 125 / 150 : 110); tempo.push(25 / 3.6); kadenz.push(w ? 82 : 0);
+    }
+    return { zeit, watt, puls, tempoMs: tempo, kadenz };
+  }
+  const sonntag = (a, datum) => compareDay(plan, TH4, datum || SO_W1, START,
+    [{ id: 'i1', type: 'Ride', name: 'Lange Fahrt', start_date_local: W.isoDayLocal(datum || SO_W1) + 'T09:00:00',
+       moving_time: 14400, elapsed_time: 14400, distance: 100000 }],
+    { i1: { z1: 600, z2: 13800, _total: 14400, _quelle: 'watt', _method: 'zeitgewichtet',
+            _takt: 1, _samples: 14400, _abschnitte: a } }, [], []);
+
+  it('nur an der langen Fahrt eines Plans, der sie nennt', () => {
+    expect(abschnittsRahmen(p2, TH4, 1, true).durchhaltenSek).toBe(3600);
+    expect(abschnittsRahmen(p2, TH4, 1, false).durchhaltenSek).toBeNull();
+    expect(abschnittsRahmen(plan, TH, 8, true).durchhaltenSek).toBeNull();
+  });
+
+  it('rechnet ohne Rollphasen', () => {
+    const a = abschnittsAuswertung(abschnittsRahmen(p2, TH4, 1, true), lang(), null);
+    expect(a.durchhalten.prozent).toBeCloseTo(100, 5);
+    expect(a.durchhalten.gesamt).toBeCloseTo(150, 5);
+  });
+
+  it('gleichmaessig durchgezogen: im Ziel', () => {
+    const a = abschnittsAuswertung(abschnittsRahmen(p2, TH4, 1, true), lang({ hinten: 142 }), null);
+    expect(a.durchhalten.prozent).toBeGreaterThan(95);
+    const row = sonntag(a);
+    const n = row.notes.find(x => /Durchhaltevermögen/.test(x.text));
+    expect(n.kind).toBe('good');
+  });
+
+  it('hinten eingebrochen: Hinweis, aber keine Herabstufung', () => {
+    const a = abschnittsAuswertung(abschnittsRahmen(p2, TH4, 1, true), lang({ hinten: 125 }), null);
+    expect(a.durchhalten.prozent).toBeLessThan(95);
+    const row = sonntag(a);
+    const n = row.notes.find(x => /Durchhaltevermögen/.test(x.text));
+    expect(n.kind).toBe('');
+    expect(n.text).toContain('unter 95 %');
+    expect(row.notes.some(x => x.kind === 'bad')).toBe(false);
+  });
+
+  it('mit Tempobloecken nur beobachtet', () => {
+    const a = abschnittsAuswertung(abschnittsRahmen(p2, TH4, 13, true), lang({ hinten: 120 }), null);
+    expect(a.bloeckeSoll).toMatchObject({ reps: 2, minutes: 10 });
+    const row = sonntag(a, dayFromIso('2027-03-07'));
+    const n = row.notes.find(x => /Durchhaltevermögen/.test(x.text));
+    expect(n.kind).toBe('info');
+    expect(n.text).toContain('nur beobachtet');
+  });
+
+  it('unter zwei Stunden kein Wert', () => {
+    const a = abschnittsAuswertung(abschnittsRahmen(p2, TH4, 1, true), lang({ dauer: 6000 }), null);
+    expect(a.durchhalten).toBeNull();
+  });
+});
+
+describe('Runden als Bloecke', () => {
+  it('erkennt Runden nach der geplanten Blocklaenge, auch 20 min am Sonntag', () => {
+    const p2 = plan.folge;
+    const r = abschnittsRahmen(p2, { ftp: 235, lthr: 169 }, 13, true);
+    r.bloeckeSoll = { reps: 2, minutes: 20, restMinutes: 8 };
+    const zeit = [], watt = [], tempo = [];
+    for(let s = 0; s < 4 * 3600; s++){
+      const block = (s >= 9000 && s < 10200) || (s >= 10680 && s < 11880);
+      zeit.push(s); watt.push(block ? 195 : 150); tempo.push(7);
+    }
+    const runden = [
+      { start_time: 9000, end_time: 10200, moving_time: 1200, average_watts: 195 },
+      { start_time: 10680, end_time: 11880, moving_time: 1200, average_watts: 195 }
+    ];
+    const a = abschnittsAuswertung(r, { zeit, watt, tempoMs: tempo }, runden);
+    expect(a.blockQuelle).toBe('runden');
+    expect(a.bloecke.map(b => Math.round(b.sek / 60))).toEqual([20, 20]);
   });
 });

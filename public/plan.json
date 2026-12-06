@@ -26,7 +26,7 @@
     "kadenz": "cadenceTargets.byZone gilt fuer das Cube (Do, Sa) - dort hat in Z2 die Leistung Vorrang, deshalb 80-85 rpm (Fassung 8). cadenceTargets.trekkingrad ueberschreibt einzelne Zonen fuer Di und Mi auf dem Trekkingrad, wo keine Wattvorgabe gilt und keine Kadenzdaten ankommen.",
     "zielwatt": "zielwatt steht an einem tage.do, an einem work-Schritt und an tage.sa.bloecke und nennt das Zielband in Watt direkt: min, max und herkunft. Es hat Vorrang vor jedem Prozentsatz. Seit Fassung 12 gibt es nur noch eine FTP - die aus dem Schwellentest -, und jede Vorgabe steht wieder als Prozentsatz davon; zielwatt bleibt allein fuer die gefahrenen Wochen 5 bis 9, die ihre Baender aus der Arbeits-FTP 206 bzw. 215 W behalten, die es bis zum Retest am 22.10.2026 gab. Die Analyse eines gefahrenen Tages muss gegen die Vorgabe rechnen, die an ihm galt, und nicht gegen die von heute - deshalb werden sie eingefroren und nicht nachgezogen. min gleich max heisst ein fester Wert und keine Spanne. Alles Kuenftige steht als Prozentsatz (power an einem tage.do, effort an einem Schritt, saturdayRide.blockPower an den Samstagsbloecken) und folgt damit jedem Test von selbst.",
     "videos": "Jede Übung trägt unter \"video\" die elfstellige Kennung eines deutschsprachigen YouTube-Videos (aus https://www.youtube.com/watch?v=KENNUNG). Die App zeigt das Vorschaubild und lädt das Video erst beim Antippen, über youtube-nocookie.com. Bis zum 15.11.2026 standen hier Bilder unter \"image\" – ein eigener Plan mit \"image\" bleibt gültig.",
-    "folgeplan": "Plan 2 (ab 07.12.2026) steht unter folgeplan in derselben Datei. Er erbt heartRateZones, powerZones, cadenceTargets, speedEstimate, saturdayRide, fridayOptional, intervalTimer, thresholdTest, testTaper, coreCircuit, legBlock, mobilityFlow, coordination, boneStimulus und arbeits_ftp von Plan 1, solange er sie nicht selbst nennt; texts werden zusammengelegt. Seine Woche läuft Montag bis Sonntag, jeder Tag (mo … so) ist eine Liste von Einheiten mit \"kind\": ruhe, optional, fahrt, lang, steps, test, kraft, zirkel. Schritte dürfen als Gruppe stehen: { \"wiederhole\": n, \"steps\": […], \"zwischen\": […] } – \"zwischen\" steht zwischen zwei Durchgängen, nicht nach dem letzten. \"soll\" ist das Wochensoll aus der Tabelle des Plans, der Deckel rechnet darauf. Wochen nach der letzten ausgearbeiteten zeigen die Form der unter fortschreibung genannten Wochen. sondertage nennt einzelne Daten mit eigenen Einheiten (Übergangswochenende)."
+    "folgeplan": "Plan 2 (ab 07.12.2026) steht unter folgeplan in derselben Datei. Er erbt heartRateZones, powerZones, cadenceTargets, speedEstimate, saturdayRide, fridayOptional, intervalTimer, thresholdTest, testTaper, coreCircuit, legBlock, mobilityFlow, coordination, boneStimulus und arbeits_ftp von Plan 1, solange er sie nicht selbst nennt; texts werden zusammengelegt. Seine Woche läuft Montag bis Sonntag, jeder Tag (mo … so) ist eine Liste von Einheiten mit \"kind\": ruhe, optional, fahrt, lang, steps, test, kraft, zirkel. Schritte dürfen als Gruppe stehen: { \"wiederhole\": n, \"steps\": […], \"zwischen\": […] } – \"zwischen\" steht zwischen zwei Durchgängen, nicht nach dem letzten. \"soll\" ist das Wochensoll aus der Tabelle des Plans, der Deckel rechnet darauf. Wochen nach der letzten ausgearbeiteten zeigen die Form der unter fortschreibung genannten Wochen. sondertage nennt einzelne Daten mit eigenen Einheiten (Übergangswochenende). Ein Eintrag unter bloecke darf langErsatz tragen: in Wochen nach der letzten ausgearbeiteten bekommt die lange Fahrt (kind lang) einer Belastungswoche dessen note und bloecke - so tragen die fortgeschriebenen Wochen in Block 2 und 3 die Tempobloecke (seit Fassung 4 des Trainingsplans 2). durchhalten nennt Fenster und Ziel der Kennzahl Durchhaltevermoegen an der langen Fahrt."
   },
   "recoveryWeeks": [
     4,
@@ -1961,7 +1961,7 @@
     "timerFesteFolge": "Der Ablauf steht fest und lässt sich nicht verstellen – er kommt aus dem Plan und nicht aus den Eingabefeldern."
   },
   "folgeplan": {
-    "planName": "Trainingsplan 2 Radfahren – Fassung 2 (Entwurf)",
+    "planName": "Trainingsplan 2 Radfahren – Fassung 4",
     "start": "2026-12-07",
     "gueltigAb": "2026-12-05",
     "weeklyVolumeCapPercent": 10,
@@ -1996,8 +1996,8 @@
         "von": 1,
         "bis": 12,
         "stunden": "6,5–8,5",
-        "sonntag": "3:15 → 4:40 h",
-        "schwerpunkt": "Zweiter Qualitätstag, lange Fahrt bis ca. 4:40 h, Krafttraining mit Gewichten lernen, Verpflegung 60 → 70 g/h"
+        "sonntag": "3:15 → 4:40 h, reines Z2",
+        "schwerpunkt": "Zweiter Qualitätstag, lange Fahrt bis ca. 4:40 h als reines Z2 (Durchhaltevermögen ≥ 95 %), Krafttraining mit Gewichten lernen, Verpflegung 60 → 70 g/h"
       },
       {
         "nr": 2,
@@ -2005,8 +2005,17 @@
         "von": 13,
         "bis": 21,
         "stunden": "9–10",
-        "sonntag": "4:40 → 5:30 h, bis 1.500 hm",
-        "schwerpunkt": "Mittwoch lange Pendelstrecke, erste Fahrt über 150 km"
+        "sonntag": "4:40 → 5:30 h, bis 1.500 hm, Tempoblöcke 2 × 10 → 2 × 20 min",
+        "schwerpunkt": "Tempo im letzten Drittel der langen Fahrt, Mittwoch lange Pendelstrecke, erste Fahrt über 150 km",
+        "langErsatz": {
+          "note": "Z2 auf dem Cube mit Tempoblöcken im letzten Drittel. Sprechtest ist oberste Instanz im Z2-Anteil, Decoupling Pw:HR höchstens 5 % – gerechnet nur über den Z2-Anteil vor dem ersten Block. Zielkadenz 80–85 rpm.",
+          "bloecke": {
+            "reps": 2,
+            "minutes": 10,
+            "restMinutes": 8,
+            "note": "Im letzten Drittel der Fahrt, nicht in den letzten 15 min, 8 min locker dazwischen. Kadenz 85–90 rpm, Atmung merklich vertieft, Sprechen nur noch in kurzen Sätzen. Wird der Sonntag verkürzt, bleiben die Blöcke – gekürzt wird der Z2-Anteil davor. Steigerung: +5 min je Block pro Belastungswoche, bis 2 × 20 min."
+          }
+        }
       },
       {
         "nr": 3,
@@ -2014,8 +2023,17 @@
         "von": 22,
         "bis": 33,
         "stunden": "10–12",
-        "sonntag": "5–7 h, 150 → 200 km, über 2.000 hm",
-        "schwerpunkt": "Tempoblöcke spät in der Fahrt, Verpflegung 80–90 g/h, Zwei-Tage-Blöcke, Rad am Ring",
+        "sonntag": "5–7 h, 150 → 200 km, über 2.000 hm, Tempoblöcke 3 × 15 → 3 × 20 min",
+        "schwerpunkt": "Durchhaltevermögen, Verpflegung 80–90 g/h, Zwei-Tage-Blöcke, Rad am Ring",
+        "langErsatz": {
+          "note": "Z2 auf dem Cube mit Tempoblöcken im letzten Drittel. Sprechtest ist oberste Instanz im Z2-Anteil, Decoupling Pw:HR höchstens 5 % – gerechnet nur über den Z2-Anteil vor dem ersten Block. Zielkadenz 80–85 rpm.",
+          "bloecke": {
+            "reps": 3,
+            "minutes": 15,
+            "restMinutes": 8,
+            "note": "Im letzten Drittel der Fahrt, nicht in den letzten 15 min, 8 min locker dazwischen. Kadenz 85–90 rpm, Atmung merklich vertieft, Sprechen nur noch in kurzen Sätzen. Wird der Sonntag verkürzt, bleiben die Blöcke – gekürzt wird der Z2-Anteil davor. Steigerung bis 3 × 20 min, danach länger statt härter."
+          }
+        },
         "kraftErsatz": {
           "beineModerat": null,
           "beine": "beineErhaltung"
@@ -2041,7 +2059,7 @@
         "bis": 47,
         "stunden": "7–9",
         "sonntag": "kürzer",
-        "schwerpunkt": "VO2max, Schwelle, Sprint, Kraft schwerer"
+        "schwerpunkt": "VO2max, Schwelle, Kraft schwerer"
       },
       {
         "nr": 6,
@@ -2057,7 +2075,7 @@
       "belastung": 11,
       "erholung": 12,
       "test": 9,
-      "hinweis": "Diese Woche ist noch nicht ausgearbeitet – die Blöcke ab März werden jeweils vor Blockbeginn wochengenau geplant. Bis dahin zeigt die App die Wochenform der Woche 11 (Belastung), 12 (Erholung) bzw. 9 (Testwoche)."
+      "hinweis": "Diese Woche ist noch nicht ausgearbeitet – die Blöcke ab März werden jeweils vor Blockbeginn wochengenau geplant. Bis dahin zeigt die App die Wochenform der Woche 11 (Belastung), 12 (Erholung) bzw. 9 (Testwoche); in Block 2 und 3 trägt die lange Fahrt einer Belastungswoche die Tempoblöcke in der Startdosis des Blocks."
     },
     "sondertage": {
       "2026-12-05": {
@@ -2332,7 +2350,12 @@
     },
     "texts": {
       "mondayRest": "Montag kein Rad.",
-      "wellnessRule": "Wellness-Gate morgens vor jedem Qualitätstag (Di und Do) prüfen: Ruhepuls > 7-Tage-Schnitt + 5 bpm (abgeschlossener Wert des Vortags), HRV deutlich unter dem 7-Tage-Schnitt oder zwei Nächte unter 6 h Schlaf → die Qualitätseinheit wird 60 min Z2. Die HRV zählt erst als Auslöser, wenn mindestens vier Wochen Werte vorliegen. Zwei rote Tage hintereinander → die ganze Woche als Erholungswoche."
+      "wellnessRule": "Wellness-Gate morgens vor jedem Qualitätstag (Di und Do) prüfen: Ruhepuls > 7-Tage-Schnitt + 5 bpm (abgeschlossener Wert des Vortags), HRV deutlich unter dem 7-Tage-Schnitt oder zwei Nächte unter 6 h Schlaf → die Qualitätseinheit wird 60 min Z2. Maßgeblich ist der HRV-Nachtwert in intervals.icu, nicht Garmins HRV-Ampel; er zählt erst als Auslöser, wenn mindestens vier Wochen Werte vorliegen. Der Puls beim Einrollen ist kein Abbruchkriterium – Kälte und Anspannung treiben ihn hoch. Zwei rote Tage hintereinander → die ganze Woche als Erholungswoche."
+    },
+    "durchhalten": {
+      "fensterMinuten": 60,
+      "zielProzent": 95,
+      "note": "Ø-Leistung beim Treten in der letzten Stunde ÷ Ø-Leistung beim Treten der ganzen Fahrt, ohne Rollphasen (0 W und Stillstand fallen heraus). Ziel bei reinen Z2-Fahrten mindestens 95 %. An Fahrten mit Tempoblöcken heben die Blöcke den Schnitt der letzten Stunde – dort wird die Kennzahl nur angezeigt, gewertet wird, ob die Blöcke im Band liegen."
     },
     "kraft": {
       "phasen": {
@@ -2851,7 +2874,7 @@
                 "abMinuten": 90,
                 "note": "Ab 90 min Fahrzeit. In intervals.icu als carbs_ingested eintragen – Darmtraining für die 250-km-Tour."
               },
-              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm."
+              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm. Durchhaltevermögen: Leistung der letzten Stunde mindestens 95 % des Gesamtschnitts – darunter ist die Fahrt hinten eingebrochen, meist zu wenig gegessen."
             }
           ],
           "di": [
@@ -2891,7 +2914,7 @@
                       "zone": "z5",
                       "sprint": true,
                       "effort": "Sprint, maximal – im Sitzen",
-                      "note": "Rollender Start bei ca. 25 km/h."
+                      "note": "Rollender Start bei ca. 25 km/h. Feste Kleindosis zum Erhalt der Schnellkraft – keine Steigerung."
                     }
                   ],
                   "zwischen": [
@@ -3122,7 +3145,7 @@
                 "abMinuten": 90,
                 "note": "Ab 90 min Fahrzeit. In intervals.icu als carbs_ingested eintragen – Darmtraining für die 250-km-Tour."
               },
-              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm."
+              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm. Durchhaltevermögen: Leistung der letzten Stunde mindestens 95 % des Gesamtschnitts – darunter ist die Fahrt hinten eingebrochen, meist zu wenig gegessen."
             }
           ],
           "di": [
@@ -3162,7 +3185,7 @@
                       "zone": "z5",
                       "sprint": true,
                       "effort": "Sprint, maximal – im Sitzen",
-                      "note": "Rollender Start bei ca. 25 km/h."
+                      "note": "Rollender Start bei ca. 25 km/h. Feste Kleindosis zum Erhalt der Schnellkraft – keine Steigerung."
                     }
                   ],
                   "zwischen": [
@@ -3347,7 +3370,7 @@
                 "abMinuten": 90,
                 "note": "Ab 90 min Fahrzeit. In intervals.icu als carbs_ingested eintragen – Darmtraining für die 250-km-Tour."
               },
-              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm."
+              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm. Durchhaltevermögen: Leistung der letzten Stunde mindestens 95 % des Gesamtschnitts – darunter ist die Fahrt hinten eingebrochen, meist zu wenig gegessen."
             }
           ],
           "di": [
@@ -3387,7 +3410,7 @@
                       "zone": "z5",
                       "sprint": true,
                       "effort": "Sprint, maximal – im Sitzen",
-                      "note": "Rollender Start bei ca. 25 km/h."
+                      "note": "Rollender Start bei ca. 25 km/h. Feste Kleindosis zum Erhalt der Schnellkraft – keine Steigerung."
                     }
                   ],
                   "zwischen": [
@@ -3527,7 +3550,7 @@
                 "abMinuten": 90,
                 "note": "Ab 90 min Fahrzeit. In intervals.icu als carbs_ingested eintragen – Darmtraining für die 250-km-Tour."
               },
-              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm."
+              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm. Durchhaltevermögen: Leistung der letzten Stunde mindestens 95 % des Gesamtschnitts – darunter ist die Fahrt hinten eingebrochen, meist zu wenig gegessen."
             }
           ],
           "di": [
@@ -3543,7 +3566,7 @@
               "kind": "steps",
               "zeit": "abends",
               "art": "intervalle",
-              "title": "Rad – VO2max 5 × 4 min + 8 Sprints",
+              "title": "Rad – VO2max 5 × 4 min + 6 Sprints",
               "zone": "z5",
               "steering": "112–116 % FTP, Atmung führt",
               "note": "Auf dem Cube. Dezember bis Ende März im Dunkeln: bekannte, befestigte, verkehrsarme Strecke (Plan 1, Abschnitt 4.11).",
@@ -3557,7 +3580,7 @@
                   "note": "Nach 10 min Einfahren folgen die Sprints, vor dem Hauptteil."
                 },
                 {
-                  "wiederhole": 8,
+                  "wiederhole": 6,
                   "steps": [
                     {
                       "type": "work",
@@ -3567,7 +3590,7 @@
                       "zone": "z5",
                       "sprint": true,
                       "effort": "Sprint, maximal – im Sitzen",
-                      "note": "Rollender Start bei ca. 25 km/h."
+                      "note": "Rollender Start bei ca. 25 km/h. Feste Kleindosis zum Erhalt der Schnellkraft – keine Steigerung."
                     }
                   ],
                   "zwischen": [
@@ -3752,7 +3775,7 @@
                 "abMinuten": 90,
                 "note": "Ab 90 min Fahrzeit. In intervals.icu als carbs_ingested eintragen – Darmtraining für die 250-km-Tour."
               },
-              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm."
+              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm. Durchhaltevermögen: Leistung der letzten Stunde mindestens 95 % des Gesamtschnitts – darunter ist die Fahrt hinten eingebrochen, meist zu wenig gegessen."
             }
           ],
           "di": [
@@ -3768,7 +3791,7 @@
               "kind": "steps",
               "zeit": "abends",
               "art": "intervalle",
-              "title": "Rad – VO2max 5 × 4 min + 8 Sprints",
+              "title": "Rad – VO2max 5 × 4 min + 6 Sprints",
               "zone": "z5",
               "steering": "112–116 % FTP, Atmung führt",
               "note": "Auf dem Cube. Dezember bis Ende März im Dunkeln: bekannte, befestigte, verkehrsarme Strecke (Plan 1, Abschnitt 4.11).",
@@ -3782,7 +3805,7 @@
                   "note": "Nach 10 min Einfahren folgen die Sprints, vor dem Hauptteil."
                 },
                 {
-                  "wiederhole": 8,
+                  "wiederhole": 6,
                   "steps": [
                     {
                       "type": "work",
@@ -3792,7 +3815,7 @@
                       "zone": "z5",
                       "sprint": true,
                       "effort": "Sprint, maximal – im Sitzen",
-                      "note": "Rollender Start bei ca. 25 km/h."
+                      "note": "Rollender Start bei ca. 25 km/h. Feste Kleindosis zum Erhalt der Schnellkraft – keine Steigerung."
                     }
                   ],
                   "zwischen": [
@@ -3977,7 +4000,7 @@
                 "abMinuten": 90,
                 "note": "Ab 90 min Fahrzeit. In intervals.icu als carbs_ingested eintragen – Darmtraining für die 250-km-Tour."
               },
-              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm."
+              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm. Durchhaltevermögen: Leistung der letzten Stunde mindestens 95 % des Gesamtschnitts – darunter ist die Fahrt hinten eingebrochen, meist zu wenig gegessen."
             }
           ],
           "di": [
@@ -4017,7 +4040,7 @@
                       "zone": "z5",
                       "sprint": true,
                       "effort": "Sprint, maximal – im Sitzen",
-                      "note": "Rollender Start bei ca. 25 km/h."
+                      "note": "Rollender Start bei ca. 25 km/h. Feste Kleindosis zum Erhalt der Schnellkraft – keine Steigerung."
                     }
                   ],
                   "zwischen": [
@@ -4157,7 +4180,7 @@
                 "abMinuten": 90,
                 "note": "Ab 90 min Fahrzeit. In intervals.icu als carbs_ingested eintragen – Darmtraining für die 250-km-Tour."
               },
-              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm."
+              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm. Durchhaltevermögen: Leistung der letzten Stunde mindestens 95 % des Gesamtschnitts – darunter ist die Fahrt hinten eingebrochen, meist zu wenig gegessen."
             }
           ],
           "di": [
@@ -4173,7 +4196,7 @@
               "kind": "steps",
               "zeit": "abends",
               "art": "intervalle",
-              "title": "Rad – Kurzintervalle 30/15 3 × 10 + 8 Sprints",
+              "title": "Rad – Kurzintervalle 30/15 3 × 10 + 6 Sprints",
               "zone": "z5",
               "steering": "125–135 % FTP, alle Wiederholungen einer Serie gleich stark",
               "note": "Kalibrierung: so hart, dass alle Wiederholungen einer Serie gleich stark gelingen. Steigerung über die Zahl der Wiederholungen (10 → 13 pro Serie), dann über die Leistung. Auf dem Cube, im Dunkeln auf bekannter Strecke.",
@@ -4187,17 +4210,17 @@
                   "note": "Nach 10 min Einfahren folgen die Sprints, vor dem Hauptteil."
                 },
                 {
-                  "wiederhole": 8,
+                  "wiederhole": 6,
                   "steps": [
                     {
                       "type": "work",
                       "label": "Sprint",
                       "short": "Sprint",
-                      "seconds": 15,
+                      "seconds": 10,
                       "zone": "z5",
                       "sprint": true,
-                      "effort": "Sprint, maximal – im Stehen",
-                      "note": "Rollender Start bei ca. 25 km/h."
+                      "effort": "Sprint, maximal – im Sitzen",
+                      "note": "Rollender Start bei ca. 25 km/h. Feste Kleindosis zum Erhalt der Schnellkraft – keine Steigerung."
                     }
                   ],
                   "zwischen": [
@@ -4395,7 +4418,7 @@
                 "abMinuten": 90,
                 "note": "Ab 90 min Fahrzeit. In intervals.icu als carbs_ingested eintragen – Darmtraining für die 250-km-Tour."
               },
-              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm."
+              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm. Durchhaltevermögen: Leistung der letzten Stunde mindestens 95 % des Gesamtschnitts – darunter ist die Fahrt hinten eingebrochen, meist zu wenig gegessen."
             }
           ],
           "di": [
@@ -4411,7 +4434,7 @@
               "kind": "steps",
               "zeit": "abends",
               "art": "intervalle",
-              "title": "Rad – VO2max 5 × 4 min + 8 Sprints",
+              "title": "Rad – VO2max 5 × 4 min + 6 Sprints",
               "zone": "z5",
               "steering": "112–116 % FTP, Atmung führt",
               "note": "Auf dem Cube. Dezember bis Ende März im Dunkeln: bekannte, befestigte, verkehrsarme Strecke (Plan 1, Abschnitt 4.11).",
@@ -4425,17 +4448,17 @@
                   "note": "Nach 10 min Einfahren folgen die Sprints, vor dem Hauptteil."
                 },
                 {
-                  "wiederhole": 8,
+                  "wiederhole": 6,
                   "steps": [
                     {
                       "type": "work",
                       "label": "Sprint",
                       "short": "Sprint",
-                      "seconds": 15,
+                      "seconds": 10,
                       "zone": "z5",
                       "sprint": true,
-                      "effort": "Sprint, maximal – im Stehen",
-                      "note": "Rollender Start bei ca. 25 km/h."
+                      "effort": "Sprint, maximal – im Sitzen",
+                      "note": "Rollender Start bei ca. 25 km/h. Feste Kleindosis zum Erhalt der Schnellkraft – keine Steigerung."
                     }
                   ],
                   "zwischen": [
@@ -4618,7 +4641,7 @@
                 "abMinuten": 90,
                 "note": "Ab 90 min Fahrzeit. In intervals.icu als carbs_ingested eintragen – Darmtraining für die 250-km-Tour."
               },
-              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm."
+              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm. Durchhaltevermögen: Leistung der letzten Stunde mindestens 95 % des Gesamtschnitts – darunter ist die Fahrt hinten eingebrochen, meist zu wenig gegessen."
             }
           ],
           "di": [
@@ -4738,7 +4761,7 @@
                 "abMinuten": 90,
                 "note": "Ab 90 min Fahrzeit. In intervals.icu als carbs_ingested eintragen – Darmtraining für die 250-km-Tour."
               },
-              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm."
+              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm. Durchhaltevermögen: Leistung der letzten Stunde mindestens 95 % des Gesamtschnitts – darunter ist die Fahrt hinten eingebrochen, meist zu wenig gegessen."
             }
           ],
           "di": [
@@ -4754,7 +4777,7 @@
               "kind": "steps",
               "zeit": "abends",
               "art": "intervalle",
-              "title": "Rad – Kurzintervalle 30/15 3 × 13 + 10 Sprints",
+              "title": "Rad – Kurzintervalle 30/15 3 × 13 + 6 Sprints",
               "zone": "z5",
               "steering": "125–135 % FTP, alle Wiederholungen einer Serie gleich stark",
               "note": "Steigerung über die Zahl der Wiederholungen (10 → 13 pro Serie), dann über die Leistung. Auf dem Cube, im Dunkeln auf bekannter Strecke.",
@@ -4768,17 +4791,17 @@
                   "note": "Nach 10 min Einfahren folgen die Sprints, vor dem Hauptteil."
                 },
                 {
-                  "wiederhole": 10,
+                  "wiederhole": 6,
                   "steps": [
                     {
                       "type": "work",
                       "label": "Sprint",
                       "short": "Sprint",
-                      "seconds": 15,
+                      "seconds": 10,
                       "zone": "z5",
                       "sprint": true,
-                      "effort": "Sprint, maximal – im Stehen",
-                      "note": "Rollender Start bei ca. 25 km/h."
+                      "effort": "Sprint, maximal – im Sitzen",
+                      "note": "Rollender Start bei ca. 25 km/h. Feste Kleindosis zum Erhalt der Schnellkraft – keine Steigerung."
                     }
                   ],
                   "zwischen": [
@@ -4976,7 +4999,7 @@
                 "abMinuten": 90,
                 "note": "Ab 90 min Fahrzeit. In intervals.icu als carbs_ingested eintragen – Darmtraining für die 250-km-Tour."
               },
-              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm."
+              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm. Durchhaltevermögen: Leistung der letzten Stunde mindestens 95 % des Gesamtschnitts – darunter ist die Fahrt hinten eingebrochen, meist zu wenig gegessen."
             }
           ],
           "di": [
@@ -4992,7 +5015,7 @@
               "kind": "steps",
               "zeit": "abends",
               "art": "intervalle",
-              "title": "Rad – VO2max 5 × 4 min + 10 Sprints",
+              "title": "Rad – VO2max 5 × 4 min + 6 Sprints",
               "zone": "z5",
               "steering": "112–116 % FTP, Atmung führt",
               "note": "Auf dem Cube. Dezember bis Ende März im Dunkeln: bekannte, befestigte, verkehrsarme Strecke (Plan 1, Abschnitt 4.11).",
@@ -5006,17 +5029,17 @@
                   "note": "Nach 10 min Einfahren folgen die Sprints, vor dem Hauptteil."
                 },
                 {
-                  "wiederhole": 10,
+                  "wiederhole": 6,
                   "steps": [
                     {
                       "type": "work",
                       "label": "Sprint",
                       "short": "Sprint",
-                      "seconds": 15,
+                      "seconds": 10,
                       "zone": "z5",
                       "sprint": true,
-                      "effort": "Sprint, maximal – im Stehen",
-                      "note": "Rollender Start bei ca. 25 km/h."
+                      "effort": "Sprint, maximal – im Sitzen",
+                      "note": "Rollender Start bei ca. 25 km/h. Feste Kleindosis zum Erhalt der Schnellkraft – keine Steigerung."
                     }
                   ],
                   "zwischen": [
@@ -5201,7 +5224,7 @@
                 "abMinuten": 90,
                 "note": "Ab 90 min Fahrzeit. In intervals.icu als carbs_ingested eintragen – Darmtraining für die 250-km-Tour."
               },
-              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm."
+              "note": "Reines Z2 auf dem Cube, Sprechtest ist oberste Instanz, Decoupling Pw:HR höchstens 5 %. Zielkadenz 80–85 rpm. Durchhaltevermögen: Leistung der letzten Stunde mindestens 95 % des Gesamtschnitts – darunter ist die Fahrt hinten eingebrochen, meist zu wenig gegessen."
             }
           ],
           "di": [
@@ -5241,7 +5264,7 @@
                       "zone": "z5",
                       "sprint": true,
                       "effort": "Sprint, maximal – im Sitzen",
-                      "note": "Rollender Start bei ca. 25 km/h."
+                      "note": "Rollender Start bei ca. 25 km/h. Feste Kleindosis zum Erhalt der Schnellkraft – keine Steigerung."
                     }
                   ],
                   "zwischen": [
